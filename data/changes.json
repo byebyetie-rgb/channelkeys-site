@@ -1,48 +1,30 @@
 {
- "snapshot_date": "2026-11-17",
- "prev_snapshot_date": "2026-11-08",
+ "snapshot_date": "2026-11-22",
+ "prev_snapshot_date": "2026-11-17",
  "by_table": [
   {
    "table": "ndc_package",
-   "added": 1161,
-   "removed": 660,
-   "changed": 752
+   "added": 317,
+   "removed": 148,
+   "changed": 143
   },
   {
    "table": "ndc_product",
-   "added": 3320,
-   "removed": 2985,
-   "changed": 4
-  },
-  {
-   "table": "ob_exclusivity",
-   "added": 41,
-   "removed": 0,
+   "added": 801,
+   "removed": 716,
    "changed": 0
   },
   {
-   "table": "ob_patent",
-   "added": 176,
-   "removed": 15,
-   "changed": 17
-  },
-  {
-   "table": "ob_product",
-   "added": 125,
-   "removed": 0,
-   "changed": 474
-  },
-  {
    "table": "opais_contract_pharmacy",
-   "added": 143,
+   "added": 158,
    "removed": 0,
-   "changed": 446
+   "changed": 298
   },
   {
    "table": "opais_covered_entity",
-   "added": 92,
+   "added": 54,
    "removed": 0,
-   "changed": 174
+   "changed": 89
   }
  ],
  "highlights": [
@@ -50,36 +32,36 @@
    "title": "New NDC packages listed",
    "items": [
     {
-     "key": "47682086003",
-     "detail": "3 TUBE in 1 BOX (47682-860-03)  / 56 g in 1 TUBE"
+     "key": "68788419703",
+     "detail": "30 TABLET, COATED in 1 BOTTLE (68788-4197-3) "
     },
     {
-     "key": "49035061246",
-     "detail": "10 BLISTER PACK in 1 CARTON (49035-612-46)  / 1 TABLET in 1 BLISTER PACK"
+     "key": "68788419806",
+     "detail": "60 TABLET in 1 BOTTLE (68788-4198-6) "
     },
     {
-     "key": "49884054601",
-     "detail": "100 CAPSULE, EXTENDED RELEASE in 1 BOTTLE (49884-546-01) "
+     "key": "68788420003",
+     "detail": "30 TABLET in 1 BOTTLE, PLASTIC (68788-4200-3) "
     },
     {
-     "key": "00941043051",
-     "detail": "1500 mL in 1 BAG (0941-0430-51) "
+     "key": "68788420303",
+     "detail": "30 TABLET in 1 BOTTLE (68788-4203-3) "
     },
     {
-     "key": "14141060501",
-     "detail": "1 BOTTLE, GLASS in 1 BOX (14141-605-01)  / 27 mL in 1 BOTTLE, GLASS"
+     "key": "70372072901",
+     "detail": "5 g in 1 POUCH (70372-729-01) "
     },
     {
-     "key": "14141060701",
-     "detail": "1 BOTTLE, GLASS in 1 BOX (14141-607-01)  / 27 mL in 1 BOTTLE, GLASS"
+     "key": "70518075900",
+     "detail": "30 TABLET in 1 BLISTER PACK (70518-0759-0) "
     },
     {
-     "key": "16110083330",
-     "detail": "1 TUBE in 1 CARTON (16110-833-30)  / 30 g in 1 TUBE"
+     "key": "81672505102",
+     "detail": "1 TUBE in 1 PACKAGE (81672-5051-2)  / 2 g in 1 TUBE"
     },
     {
-     "key": "25021032584",
-     "detail": "10 BAG in 1 CARTON (25021-325-84)  / 250 mL in 1 BAG"
+     "key": "85114102105",
+     "detail": "368 g in 1 JAR (85114-1021-5) "
     }
    ]
   },
@@ -87,36 +69,36 @@
    "title": "340B contract pharmacy arrangements added",
    "items": [
     {
-     "key": "CAH171369-00|453017",
-     "detail": "HODGEMAN COUNTY PHARMACY II, LLC, KS"
+     "key": "CHC55683-00|453020",
+     "detail": "ADVANCED CARE SCRIPTS, INC, FL"
     },
     {
-     "key": "CH051980|453015",
-     "detail": "GLOMBOWSKI LLC, MI"
+     "key": "CHC55683-00|453021",
+     "detail": "CAREMARK FLORIDA SPECIALTY PHARMACY LLC, FL"
     },
     {
-     "key": "CH05198AN|453009",
-     "detail": "WALGREENS SPECIALTY PHARMACY, LLC, PA"
+     "key": "CHC55683-00|453022",
+     "detail": "CAREMARK ILLINOIS SPECIALTY PHARMACY, LL, IL"
     },
     {
-     "key": "CH05198AZ|453010",
-     "detail": "MODERN MEDICAL SERVICE, INC., MI"
+     "key": "CHC55683-00|453023",
+     "detail": "CAREMARK KANSAS SPECIALTY PHARMACY, KS"
     },
     {
-     "key": "CH05198BC|453011",
-     "detail": "ACCREDO HEALTH GROUP INC, PA"
+     "key": "CHC55683-00|453024",
+     "detail": "CAREMARK MASSACHUSETTS SPECIALTY PHARMAC, MA"
     },
     {
-     "key": "CH05198BC|453012",
-     "detail": "WALGREEN CO., MI"
+     "key": "CHC55683-00|453025",
+     "detail": "CAREMARK MICHIGAN SPECIALTY PHARMACY, LL, MI"
     },
     {
-     "key": "CH05198BD|453013",
-     "detail": "WALGREENS SPECIALTY PHARMACY, LLC, TX"
+     "key": "CHC55683-00|453026",
+     "detail": "CAREMARK NEW JERSEY SPECIALTY PHCY, LLC, NJ"
     },
     {
-     "key": "CH05198L|453016",
-     "detail": "GLOMBOWSKI LLC, MI"
+     "key": "CHC55683-00|453027",
+     "detail": "CAREMARK NORTH CAROLINA SPECIALTY PHARMA, NC"
     }
    ]
   },
@@ -124,73 +106,36 @@
    "title": "340B covered entities changed",
    "items": [
     {
-     "key": "CAH331318-21",
-     "detail": "Carthage Area Hospital, Inc."
+     "key": "CAH251305-01",
+     "detail": "LAWRENCE COUNTY HOSPITAL"
     },
     {
-     "key": "CAH451379-04",
-     "detail": "CORYELL COUNTY MEMORIAL HOSPITAL AUTHORITY"
+     "key": "CAH251339-00",
+     "detail": "QUITMAN COMMUNITY HOSPITAL"
     },
     {
-     "key": "CH04078U",
-     "detail": "DELTA HEALTH CENTER, INC."
+     "key": "CH01004M",
+     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
     },
     {
-     "key": "CH04078V",
-     "detail": "DELTA HEALTH CENTER, INC."
+     "key": "CH01004N",
+     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
     },
     {
-     "key": "CH04078W",
-     "detail": "DELTA HEALTH CENTER, INC."
+     "key": "CH01004R",
+     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
     },
     {
-     "key": "CH04078X",
-     "detail": "DELTA HEALTH CENTER, INC."
+     "key": "CH01004S",
+     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
     },
     {
-     "key": "CH05198BC",
-     "detail": "ALCONA CITIZENS FOR HEALTH INC"
+     "key": "CH01458BL",
+     "detail": "PENOBSCOT COMMUNITY HEALTH CENTER, INC."
     },
     {
-     "key": "CH05198BD",
-     "detail": "ALCONA CITIZENS FOR HEALTH INC"
-    }
-   ]
-  },
-  {
-   "title": "Orange Book patents added",
-   "items": [
-    {
-     "key": "N|215430|001|12740949|U-4516",
-     "detail": "2043-02-15"
-    },
-    {
-     "key": "N|215430|002|12740949|U-4516",
-     "detail": "2043-02-15"
-    },
-    {
-     "key": "N|218436|001|12751949|U-4611",
-     "detail": "2043-12-09"
-    },
-    {
-     "key": "N|218436|001|12751949|U-4612",
-     "detail": "2043-12-09"
-    },
-    {
-     "key": "N|011366|002|12758502|U-4613",
-     "detail": "2043-12-23"
-    },
-    {
-     "key": "N|208716|001|11634426|U-4614",
-     "detail": "2039-07-11"
-    },
-    {
-     "key": "N|208716|002|11634426|U-4614",
-     "detail": "2039-07-11"
-    },
-    {
-     "key": "N|208716|003|11634426|U-4614",
-     "detail": "2039-07-11"
+     "key": "CH03104B",
+     "detail": "PENDLETON COMMUNITY CARE, INC."
     }
    ]
   }
