@@ -1,141 +1,61 @@
 {
- "snapshot_date": "2026-12-07",
- "prev_snapshot_date": "2026-11-29",
+ "snapshot_date": "2026-12-08",
+ "prev_snapshot_date": "2026-12-07",
  "by_table": [
   {
    "table": "ndc_package",
-   "added": 1613,
-   "removed": 966,
-   "changed": 1024
-  },
-  {
-   "table": "ndc_product",
-   "added": 3703,
-   "removed": 3301,
-   "changed": 9
+   "added": 0,
+   "removed": 0,
+   "changed": 3
   },
   {
    "table": "opais_contract_pharmacy",
-   "added": 24,
+   "added": 0,
    "removed": 0,
-   "changed": 423
+   "changed": 385
   },
   {
    "table": "opais_covered_entity",
-   "added": 10,
+   "added": 1,
    "removed": 0,
-   "changed": 276
+   "changed": 8
   }
  ],
  "highlights": [
   {
-   "title": "New NDC packages listed",
-   "items": [
-    {
-     "key": "67457078940",
-     "detail": "1 KIT in 1 KIT (67457-789-40)  *  3 mL in 1 VIAL, SINGLE-DOSE (67457-787-40)  *  5 mL in 1 VIAL (67457-785-05) "
-    },
-    {
-     "key": "68016073401",
-     "detail": "1 BOTTLE, PLASTIC in 1 CARTON (68016-734-01)  / 100 TABLET, COATED in 1 BOTTLE, PLASTIC"
-    },
-    {
-     "key": "68071361709",
-     "detail": "18 TABLET in 1 BOTTLE (68071-3617-9) "
-    },
-    {
-     "key": "68225028900",
-     "detail": "585 VIAL, SINGLE-DOSE in 1 BOX (68225-289-00)  / 5 mL in 1 VIAL, SINGLE-DOSE"
-    },
-    {
-     "key": "69842090624",
-     "detail": "1 KIT in 1 KIT (69842-906-24)  *  8 BLISTER PACK in 1 CARTON / 1 CAPSULE in 1 BLISTER PACK *  16 BLISTER PACK in 1 CARTON / 1 CAPSULE in 1 BLISTER PACK"
-    },
-    {
-     "key": "70000001001",
-     "detail": "1 BOTTLE, PLASTIC in 1 CARTON (70000-0010-1)  / 15 mL in 1 BOTTLE, PLASTIC"
-    },
-    {
-     "key": "70518350800",
-     "detail": "2 POUCH in 1 BOX (70518-3508-0)  / 1 TABLET, FILM COATED in 1 POUCH (70518-3508-1) "
-    },
-    {
-     "key": "71335029201",
-     "detail": "30 CAPSULE in 1 BOTTLE (71335-0292-1) "
-    }
-   ]
-  },
-  {
-   "title": "340B contract pharmacy arrangements added",
-   "items": [
-    {
-     "key": "CHC55729-00|453309",
-     "detail": "LOUIS LEONARD MINSKY INC, LA"
-    },
-    {
-     "key": "CHC55729-01|453308",
-     "detail": "LOUIS LEONARD MINSKY INC, LA"
-    },
-    {
-     "key": "RRC360147-00|453310",
-     "detail": "SPG VIENNA LLC, WV"
-    },
-    {
-     "key": "RWIID361301|453311",
-     "detail": "FIVE HORIZONS PHARMACY LLC, AL"
-    },
-    {
-     "key": "STD191431|446699",
-     "detail": "HOLMESBURG PHARMACY, PA"
-    },
-    {
-     "key": "STD191431|446704",
-     "detail": "SUNRAY DRUGS KENSINGTON, PA"
-    },
-    {
-     "key": "STD191431|446702",
-     "detail": "SUNRAY DRUGS SPECIALTY, PA"
-    },
-    {
-     "key": "STD191431|446696",
-     "detail": "THE MEDICINE SHOPPE, PA"
-    }
-   ]
-  },
-  {
    "title": "340B covered entities changed",
    "items": [
     {
-     "key": "CH04126E",
-     "detail": "CHATTANOOGA HAMILTON COUNTY HOSPITAL AUTHORITY"
+     "key": "CAH271309-00",
+     "detail": "PRAIRIE COMMUNITY HOSPITAL"
     },
     {
-     "key": "CH08073AB",
-     "detail": "METRO COMMUNITY PROVIDER NETWORK, INC."
+     "key": "CAH371340-00",
+     "detail": "MEMORIAL HOSPITAL OF TEXAS COUNTY"
     },
     {
-     "key": "CH090130",
-     "detail": "SUNSET COMMUNITY HEALTH CENTER, INC."
+     "key": "DSH180029J",
+     "detail": "HAZARD ARH REGIONAL MEDICAL CENTER"
     },
     {
-     "key": "CH09288J",
-     "detail": "Lifelong Medical Care"
+     "key": "DSH180029K",
+     "detail": "HAZARD ARH REGIONAL MEDICAL CENTER"
     },
     {
-     "key": "CHC24160-09",
-     "detail": "Neighborhood Health Center"
+     "key": "DSH510062F",
+     "detail": "APPALACHIAN REGIONAL HEALTHCARE, INC."
     },
     {
-     "key": "DSH070025CZ",
-     "detail": "HARTFORD HOSPITAL"
+     "key": "DSH510062K",
+     "detail": "APPALACHIAN REGIONAL HEALTHCARE, INC."
     },
     {
-     "key": "DSH070025DF",
-     "detail": "HARTFORD HOSPITAL"
+     "key": "STD891194",
+     "detail": "LifeCare Partners"
     },
     {
-     "key": "DSH070025DR",
-     "detail": "HARTFORD HOSPITAL"
+     "key": "STD891202",
+     "detail": "LifeCare Partners"
     }
    ]
   }
