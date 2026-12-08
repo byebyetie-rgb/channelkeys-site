@@ -1,30 +1,30 @@
 {
- "snapshot_date": "2026-11-22",
- "prev_snapshot_date": "2026-11-17",
+ "snapshot_date": "2026-12-07",
+ "prev_snapshot_date": "2026-11-29",
  "by_table": [
   {
    "table": "ndc_package",
-   "added": 317,
-   "removed": 148,
-   "changed": 143
+   "added": 1613,
+   "removed": 966,
+   "changed": 1024
   },
   {
    "table": "ndc_product",
-   "added": 801,
-   "removed": 716,
-   "changed": 0
+   "added": 3703,
+   "removed": 3301,
+   "changed": 9
   },
   {
    "table": "opais_contract_pharmacy",
-   "added": 158,
+   "added": 24,
    "removed": 0,
-   "changed": 298
+   "changed": 423
   },
   {
    "table": "opais_covered_entity",
-   "added": 54,
+   "added": 10,
    "removed": 0,
-   "changed": 89
+   "changed": 276
   }
  ],
  "highlights": [
@@ -32,36 +32,36 @@
    "title": "New NDC packages listed",
    "items": [
     {
-     "key": "68788419703",
-     "detail": "30 TABLET, COATED in 1 BOTTLE (68788-4197-3) "
+     "key": "67457078940",
+     "detail": "1 KIT in 1 KIT (67457-789-40)  *  3 mL in 1 VIAL, SINGLE-DOSE (67457-787-40)  *  5 mL in 1 VIAL (67457-785-05) "
     },
     {
-     "key": "68788419806",
-     "detail": "60 TABLET in 1 BOTTLE (68788-4198-6) "
+     "key": "68016073401",
+     "detail": "1 BOTTLE, PLASTIC in 1 CARTON (68016-734-01)  / 100 TABLET, COATED in 1 BOTTLE, PLASTIC"
     },
     {
-     "key": "68788420003",
-     "detail": "30 TABLET in 1 BOTTLE, PLASTIC (68788-4200-3) "
+     "key": "68071361709",
+     "detail": "18 TABLET in 1 BOTTLE (68071-3617-9) "
     },
     {
-     "key": "68788420303",
-     "detail": "30 TABLET in 1 BOTTLE (68788-4203-3) "
+     "key": "68225028900",
+     "detail": "585 VIAL, SINGLE-DOSE in 1 BOX (68225-289-00)  / 5 mL in 1 VIAL, SINGLE-DOSE"
     },
     {
-     "key": "70372072901",
-     "detail": "5 g in 1 POUCH (70372-729-01) "
+     "key": "69842090624",
+     "detail": "1 KIT in 1 KIT (69842-906-24)  *  8 BLISTER PACK in 1 CARTON / 1 CAPSULE in 1 BLISTER PACK *  16 BLISTER PACK in 1 CARTON / 1 CAPSULE in 1 BLISTER PACK"
     },
     {
-     "key": "70518075900",
-     "detail": "30 TABLET in 1 BLISTER PACK (70518-0759-0) "
+     "key": "70000001001",
+     "detail": "1 BOTTLE, PLASTIC in 1 CARTON (70000-0010-1)  / 15 mL in 1 BOTTLE, PLASTIC"
     },
     {
-     "key": "81672505102",
-     "detail": "1 TUBE in 1 PACKAGE (81672-5051-2)  / 2 g in 1 TUBE"
+     "key": "70518350800",
+     "detail": "2 POUCH in 1 BOX (70518-3508-0)  / 1 TABLET, FILM COATED in 1 POUCH (70518-3508-1) "
     },
     {
-     "key": "85114102105",
-     "detail": "368 g in 1 JAR (85114-1021-5) "
+     "key": "71335029201",
+     "detail": "30 CAPSULE in 1 BOTTLE (71335-0292-1) "
     }
    ]
   },
@@ -69,36 +69,36 @@
    "title": "340B contract pharmacy arrangements added",
    "items": [
     {
-     "key": "CHC55683-00|453020",
-     "detail": "ADVANCED CARE SCRIPTS, INC, FL"
+     "key": "CHC55729-00|453309",
+     "detail": "LOUIS LEONARD MINSKY INC, LA"
     },
     {
-     "key": "CHC55683-00|453021",
-     "detail": "CAREMARK FLORIDA SPECIALTY PHARMACY LLC, FL"
+     "key": "CHC55729-01|453308",
+     "detail": "LOUIS LEONARD MINSKY INC, LA"
     },
     {
-     "key": "CHC55683-00|453022",
-     "detail": "CAREMARK ILLINOIS SPECIALTY PHARMACY, LL, IL"
+     "key": "RRC360147-00|453310",
+     "detail": "SPG VIENNA LLC, WV"
     },
     {
-     "key": "CHC55683-00|453023",
-     "detail": "CAREMARK KANSAS SPECIALTY PHARMACY, KS"
+     "key": "RWIID361301|453311",
+     "detail": "FIVE HORIZONS PHARMACY LLC, AL"
     },
     {
-     "key": "CHC55683-00|453024",
-     "detail": "CAREMARK MASSACHUSETTS SPECIALTY PHARMAC, MA"
+     "key": "STD191431|446699",
+     "detail": "HOLMESBURG PHARMACY, PA"
     },
     {
-     "key": "CHC55683-00|453025",
-     "detail": "CAREMARK MICHIGAN SPECIALTY PHARMACY, LL, MI"
+     "key": "STD191431|446704",
+     "detail": "SUNRAY DRUGS KENSINGTON, PA"
     },
     {
-     "key": "CHC55683-00|453026",
-     "detail": "CAREMARK NEW JERSEY SPECIALTY PHCY, LLC, NJ"
+     "key": "STD191431|446702",
+     "detail": "SUNRAY DRUGS SPECIALTY, PA"
     },
     {
-     "key": "CHC55683-00|453027",
-     "detail": "CAREMARK NORTH CAROLINA SPECIALTY PHARMA, NC"
+     "key": "STD191431|446696",
+     "detail": "THE MEDICINE SHOPPE, PA"
     }
    ]
   },
@@ -106,36 +106,36 @@
    "title": "340B covered entities changed",
    "items": [
     {
-     "key": "CAH251305-01",
-     "detail": "LAWRENCE COUNTY HOSPITAL"
+     "key": "CH04126E",
+     "detail": "CHATTANOOGA HAMILTON COUNTY HOSPITAL AUTHORITY"
     },
     {
-     "key": "CAH251339-00",
-     "detail": "QUITMAN COMMUNITY HOSPITAL"
+     "key": "CH08073AB",
+     "detail": "METRO COMMUNITY PROVIDER NETWORK, INC."
     },
     {
-     "key": "CH01004M",
-     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
+     "key": "CH090130",
+     "detail": "SUNSET COMMUNITY HEALTH CENTER, INC."
     },
     {
-     "key": "CH01004N",
-     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
+     "key": "CH09288J",
+     "detail": "Lifelong Medical Care"
     },
     {
-     "key": "CH01004R",
-     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
+     "key": "CHC24160-09",
+     "detail": "Neighborhood Health Center"
     },
     {
-     "key": "CH01004S",
-     "detail": "MAINE MOBILE HEALTH PROGRAM, INC."
+     "key": "DSH070025CZ",
+     "detail": "HARTFORD HOSPITAL"
     },
     {
-     "key": "CH01458BL",
-     "detail": "PENOBSCOT COMMUNITY HEALTH CENTER, INC."
+     "key": "DSH070025DF",
+     "detail": "HARTFORD HOSPITAL"
     },
     {
-     "key": "CH03104B",
-     "detail": "PENDLETON COMMUNITY CARE, INC."
+     "key": "DSH070025DR",
+     "detail": "HARTFORD HOSPITAL"
     }
    ]
   }
