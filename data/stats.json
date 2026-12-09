@@ -1,6 +1,6 @@
 {
  "refreshed_on": "2026-12-09",
- "refreshed_at": "2026-12-09T00:32-05:00",
+ "refreshed_at": "2026-12-09T13:03-05:00",
  "ndc11": 640304.0,
  "ndc11_marketed": 257162.0,
  "products": 347094.0,
@@ -13,8 +13,8 @@
  "sdud_states": 53.0,
  "covered_entities": 95172.0,
  "covered_entities_participating": 65434.0,
- "contract_pharmacies": 410675.0,
- "contract_pharmacies_active": 244747.0,
+ "contract_pharmacies": 410679.0,
+ "contract_pharmacies_active": 244722.0,
  "op_years": [
   2024,
   2025
@@ -22,12 +22,12 @@
  "op_total_usd": 7347895376.0,
  "op_recipient_rows": 9482188.0,
  "tables": 21.0,
- "rows_total": 32258043,
+ "rows_total": 32257947,
  "sources": {
-  "orange_book": "Fri, 13 Nov 2026 16:03:15 GMT",
-  "open_payments": "Tue, 02 Jun 2026 10:03:42 GMT",
   "opais_340b": null,
+  "fda_ndc": "Tue, 08 Dec 2026 09:45:40 GMT",
   "medicaid_sdud": "Tue, 24 Nov 2026 19:40:35 GMT",
-  "fda_ndc": "Tue, 08 Dec 2026 09:45:40 GMT"
+  "orange_book": "Fri, 13 Nov 2026 16:03:15 GMT",
+  "open_payments": "Tue, 02 Jun 2026 10:03:42 GMT"
  }
 }

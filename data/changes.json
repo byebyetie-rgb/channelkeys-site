@@ -6,13 +6,25 @@
    "table": "ndc_package",
    "added": 30,
    "removed": 5,
-   "changed": 2
+   "changed": 4
   },
   {
    "table": "ndc_product",
    "added": 765,
    "removed": 686,
    "changed": 2
+  },
+  {
+   "table": "opais_contract_pharmacy",
+   "added": 4,
+   "removed": 0,
+   "changed": 115
+  },
+  {
+   "table": "opais_covered_entity",
+   "added": 0,
+   "removed": 0,
+   "changed": 48
   }
  ],
  "highlights": [
@@ -20,28 +32,28 @@
    "title": "New NDC packages listed",
    "items": [
     {
-     "key": "32228002402",
-     "detail": "4 BOTTLE in 1 BOX (32228-024-02)  / 1.8 kg in 1 BOTTLE"
+     "key": "87396001401",
+     "detail": "100 mL in 1 BOTTLE, GLASS (87396-014-01) "
     },
     {
-     "key": "87396001101",
-     "detail": "100 mL in 1 BOTTLE, GLASS (87396-011-01) "
+     "key": "87396001801",
+     "detail": "100 mL in 1 BOTTLE, GLASS (87396-018-01) "
     },
     {
-     "key": "87396003701",
-     "detail": "100 mL in 1 BOTTLE, GLASS (87396-037-01) "
+     "key": "77657003050",
+     "detail": "150 mg in 1 VIAL (77657-030-50) "
     },
     {
      "key": "70108025801",
      "detail": "1 KIT in 1 KIT (70108-258-01)  *  30 mL in 1 BOTTLE, SPRAY (70108-335-01)  *  20  in 1 CANISTER"
     },
     {
-     "key": "87396002001",
-     "detail": "100 mL in 1 BOTTLE, GLASS (87396-020-01) "
+     "key": "32228002401",
+     "detail": "4 BOTTLE in 1 BOX (32228-024-01)  / .9 kg in 1 BOTTLE"
     },
     {
-     "key": "87396004001",
-     "detail": "100 mL in 1 BOTTLE, GLASS (87396-040-01) "
+     "key": "52562002307",
+     "detail": "10 kg in 1 CONTAINER (52562-023-07) "
     },
     {
      "key": "70108035901",
@@ -50,6 +62,64 @@
     {
      "key": "70108029401",
      "detail": "1 KIT in 1 KIT (70108-294-01)  *  30 mL in 1 BOTTLE, SPRAY (70108-332-01)  *  20  in 1 CANISTER"
+    }
+   ]
+  },
+  {
+   "title": "340B contract pharmacy arrangements added",
+   "items": [
+    {
+     "key": "STD198052|453325",
+     "detail": "EKANTIK LLC., DE"
+    },
+    {
+     "key": "STD198052|453324",
+     "detail": "GREENHILL SPECIALTY PHARMACY LLC., DE"
+    },
+    {
+     "key": "STD198052|453323",
+     "detail": "IVIRA PHARMACY, DE"
+    },
+    {
+     "key": "STD198053|453326",
+     "detail": "GREENHILL SPECIALTY PHARMACY LLC., DE"
+    }
+   ]
+  },
+  {
+   "title": "340B covered entities changed",
+   "items": [
+    {
+     "key": "CAH171327-00",
+     "detail": "ELLSWORTH COUNTY MEDICAL CENTER"
+    },
+    {
+     "key": "CHC08772-05",
+     "detail": "GRACEMED HEALTH CLINIC, INC."
+    },
+    {
+     "key": "DSH050740",
+     "detail": "CEDARS-SINAI MARINA DEL REY HOSPITAL"
+    },
+    {
+     "key": "DSH050740A",
+     "detail": "CEDARS-SINAI MARINA DEL REY HOSPITAL"
+    },
+    {
+     "key": "RRC230019-00",
+     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
+    },
+    {
+     "key": "RRC230019-01",
+     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
+    },
+    {
+     "key": "RRC230019-02",
+     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
+    },
+    {
+     "key": "RRC230019-03",
+     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
     }
    ]
   }
