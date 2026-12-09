@@ -1,10 +1,10 @@
 {
- "refreshed_on": "2026-12-08",
- "refreshed_at": "2026-12-08T09:30-05:00",
- "ndc11": 640279.0,
- "ndc11_marketed": 257140.0,
- "products": 347015.0,
- "labelers": 18297.0,
+ "refreshed_on": "2026-12-09",
+ "refreshed_at": "2026-12-09T00:32-05:00",
+ "ndc11": 640304.0,
+ "ndc11_marketed": 257162.0,
+ "products": 347094.0,
+ "labelers": 18296.0,
  "applications": 27493.0,
  "applications_future_loe": 1351.0,
  "patents": 22599.0,
@@ -20,14 +20,14 @@
   2025
  ],
  "op_total_usd": 7347895376.0,
- "op_recipient_rows": 9461472.0,
+ "op_recipient_rows": 9482188.0,
  "tables": 21.0,
- "rows_total": 32237174,
+ "rows_total": 32258043,
  "sources": {
   "orange_book": "Fri, 13 Nov 2026 16:03:15 GMT",
-  "open_payments": "Thu, 04 Jun 2026 18:47:34 GMT",
+  "open_payments": "Tue, 02 Jun 2026 10:03:42 GMT",
   "opais_340b": null,
   "medicaid_sdud": "Tue, 24 Nov 2026 19:40:35 GMT",
-  "fda_ndc": "Mon, 07 Dec 2026 09:45:32 GMT"
+  "fda_ndc": "Tue, 08 Dec 2026 09:45:40 GMT"
  }
 }

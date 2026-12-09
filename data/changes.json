@@ -1,61 +1,55 @@
 {
- "snapshot_date": "2026-12-08",
- "prev_snapshot_date": "2026-12-07",
+ "snapshot_date": "2026-12-09",
+ "prev_snapshot_date": "2026-12-08",
  "by_table": [
   {
    "table": "ndc_package",
-   "added": 0,
-   "removed": 0,
-   "changed": 3
+   "added": 30,
+   "removed": 5,
+   "changed": 2
   },
   {
-   "table": "opais_contract_pharmacy",
-   "added": 0,
-   "removed": 0,
-   "changed": 385
-  },
-  {
-   "table": "opais_covered_entity",
-   "added": 1,
-   "removed": 0,
-   "changed": 8
+   "table": "ndc_product",
+   "added": 765,
+   "removed": 686,
+   "changed": 2
   }
  ],
  "highlights": [
   {
-   "title": "340B covered entities changed",
+   "title": "New NDC packages listed",
    "items": [
     {
-     "key": "CAH271309-00",
-     "detail": "PRAIRIE COMMUNITY HOSPITAL"
+     "key": "32228002402",
+     "detail": "4 BOTTLE in 1 BOX (32228-024-02)  / 1.8 kg in 1 BOTTLE"
     },
     {
-     "key": "CAH371340-00",
-     "detail": "MEMORIAL HOSPITAL OF TEXAS COUNTY"
+     "key": "87396001101",
+     "detail": "100 mL in 1 BOTTLE, GLASS (87396-011-01) "
     },
     {
-     "key": "DSH180029J",
-     "detail": "HAZARD ARH REGIONAL MEDICAL CENTER"
+     "key": "87396003701",
+     "detail": "100 mL in 1 BOTTLE, GLASS (87396-037-01) "
     },
     {
-     "key": "DSH180029K",
-     "detail": "HAZARD ARH REGIONAL MEDICAL CENTER"
+     "key": "70108025801",
+     "detail": "1 KIT in 1 KIT (70108-258-01)  *  30 mL in 1 BOTTLE, SPRAY (70108-335-01)  *  20  in 1 CANISTER"
     },
     {
-     "key": "DSH510062F",
-     "detail": "APPALACHIAN REGIONAL HEALTHCARE, INC."
+     "key": "87396002001",
+     "detail": "100 mL in 1 BOTTLE, GLASS (87396-020-01) "
     },
     {
-     "key": "DSH510062K",
-     "detail": "APPALACHIAN REGIONAL HEALTHCARE, INC."
+     "key": "87396004001",
+     "detail": "100 mL in 1 BOTTLE, GLASS (87396-040-01) "
     },
     {
-     "key": "STD891194",
-     "detail": "LifeCare Partners"
+     "key": "70108035901",
+     "detail": "1 BOTTLE, SPRAY in 1 BOX (70108-359-01)  / 40 mL in 1 BOTTLE, SPRAY"
     },
     {
-     "key": "STD891202",
-     "detail": "LifeCare Partners"
+     "key": "70108029401",
+     "detail": "1 KIT in 1 KIT (70108-294-01)  *  30 mL in 1 BOTTLE, SPRAY (70108-332-01)  *  20  in 1 CANISTER"
     }
    ]
   }
