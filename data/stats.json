@@ -1,20 +1,20 @@
 {
- "refreshed_on": "2026-12-09",
- "refreshed_at": "2026-12-09T13:03-05:00",
- "ndc11": 640304.0,
- "ndc11_marketed": 257162.0,
- "products": 347094.0,
- "labelers": 18296.0,
- "applications": 27493.0,
- "applications_future_loe": 1351.0,
- "patents": 22599.0,
+ "refreshed_on": "2026-12-14",
+ "refreshed_at": "2026-12-14T10:08-05:00",
+ "ndc11": 640892.0,
+ "ndc11_marketed": 257379.0,
+ "products": 347355.0,
+ "labelers": 18303.0,
+ "applications": 27568.0,
+ "applications_future_loe": 1359.0,
+ "patents": 22833.0,
  "sdud_rows": 18562755.0,
  "sdud_latest_quarter": 20262.0,
  "sdud_states": 53.0,
- "covered_entities": 95172.0,
+ "covered_entities": 95176.0,
  "covered_entities_participating": 65434.0,
- "contract_pharmacies": 410679.0,
- "contract_pharmacies_active": 244722.0,
+ "contract_pharmacies": 410700.0,
+ "contract_pharmacies_active": 244631.0,
  "op_years": [
   2024,
   2025
@@ -22,12 +22,12 @@
  "op_total_usd": 7347895376.0,
  "op_recipient_rows": 9482188.0,
  "tables": 21.0,
- "rows_total": 32257947,
+ "rows_total": 32268906,
  "sources": {
   "opais_340b": null,
-  "fda_ndc": "Tue, 08 Dec 2026 09:45:40 GMT",
-  "medicaid_sdud": "Tue, 24 Nov 2026 19:40:35 GMT",
-  "orange_book": "Fri, 13 Nov 2026 16:03:15 GMT",
-  "open_payments": "Tue, 02 Jun 2026 10:03:42 GMT"
+  "fda_ndc": "Mon, 14 Dec 2026 09:15:36 GMT",
+  "orange_book": "Fri, 11 Dec 2026 17:28:09 GMT",
+  "open_payments": "Thu, 04 Jun 2026 18:47:34 GMT",
+  "medicaid_sdud": "Tue, 24 Nov 2026 19:40:35 GMT"
  }
 }

@@ -1,30 +1,48 @@
 {
- "snapshot_date": "2026-12-09",
- "prev_snapshot_date": "2026-12-08",
+ "snapshot_date": "2026-12-14",
+ "prev_snapshot_date": "2026-12-09",
  "by_table": [
   {
    "table": "ndc_package",
-   "added": 30,
-   "removed": 5,
-   "changed": 4
+   "added": 1119,
+   "removed": 531,
+   "changed": 444
   },
   {
    "table": "ndc_product",
-   "added": 765,
-   "removed": 686,
-   "changed": 2
+   "added": 2502,
+   "removed": 2241,
+   "changed": 4
+  },
+  {
+   "table": "ob_exclusivity",
+   "added": 20,
+   "removed": 2,
+   "changed": 0
+  },
+  {
+   "table": "ob_patent",
+   "added": 259,
+   "removed": 25,
+   "changed": 7
+  },
+  {
+   "table": "ob_product",
+   "added": 177,
+   "removed": 1,
+   "changed": 608
   },
   {
    "table": "opais_contract_pharmacy",
-   "added": 4,
+   "added": 21,
    "removed": 0,
-   "changed": 115
+   "changed": 386
   },
   {
    "table": "opais_covered_entity",
-   "added": 0,
+   "added": 4,
    "removed": 0,
-   "changed": 48
+   "changed": 44
   }
  ],
  "highlights": [
@@ -32,36 +50,36 @@
    "title": "New NDC packages listed",
    "items": [
     {
-     "key": "87396001401",
-     "detail": "100 mL in 1 BOTTLE, GLASS (87396-014-01) "
+     "key": "38779007501",
+     "detail": "2500 g in 1 JAR (38779-0075-1) "
     },
     {
-     "key": "87396001801",
-     "detail": "100 mL in 1 BOTTLE, GLASS (87396-018-01) "
+     "key": "38779015004",
+     "detail": "25 g in 1 JAR (38779-0150-4) "
     },
     {
-     "key": "77657003050",
-     "detail": "150 mg in 1 VIAL (77657-030-50) "
+     "key": "42291002610",
+     "detail": "1000 TABLET in 1 BOTTLE (42291-026-10) "
     },
     {
-     "key": "70108025801",
-     "detail": "1 KIT in 1 KIT (70108-258-01)  *  30 mL in 1 BOTTLE, SPRAY (70108-335-01)  *  20  in 1 CANISTER"
+     "key": "42291002790",
+     "detail": "90 TABLET in 1 BOTTLE (42291-027-90) "
     },
     {
-     "key": "32228002401",
-     "detail": "4 BOTTLE in 1 BOX (32228-024-01)  / .9 kg in 1 BOTTLE"
+     "key": "42385093611",
+     "detail": "1000 TABLET, FILM COATED in 1 BOTTLE (42385-936-11) "
     },
     {
-     "key": "52562002307",
-     "detail": "10 kg in 1 CONTAINER (52562-023-07) "
+     "key": "43473012904",
+     "detail": "118 mL in 1 BOTTLE, PLASTIC (43473-129-04) "
     },
     {
-     "key": "70108035901",
-     "detail": "1 BOTTLE, SPRAY in 1 BOX (70108-359-01)  / 40 mL in 1 BOTTLE, SPRAY"
+     "key": "48201010601",
+     "detail": "1 BOTTLE, DROPPER in 1 BOX (48201-106-01)  / 15 mL in 1 BOTTLE, DROPPER"
     },
     {
-     "key": "70108029401",
-     "detail": "1 KIT in 1 KIT (70108-294-01)  *  30 mL in 1 BOTTLE, SPRAY (70108-332-01)  *  20  in 1 CANISTER"
+     "key": "51316065901",
+     "detail": "1 BOTTLE, DROPPER in 1 BOX (51316-659-01)  / 15 mL in 1 BOTTLE, DROPPER"
     }
    ]
   },
@@ -69,20 +87,36 @@
    "title": "340B contract pharmacy arrangements added",
    "items": [
     {
-     "key": "STD198052|453325",
-     "detail": "EKANTIK LLC., DE"
+     "key": "STD489101|443691",
+     "detail": "CURANT HEALTH FLORIDA, LLC, FL"
     },
     {
-     "key": "STD198052|453324",
-     "detail": "GREENHILL SPECIALTY PHARMACY LLC., DE"
+     "key": "STD489101|443692",
+     "detail": "CURANT HEALTH GEORGIA LLC, GA"
     },
     {
-     "key": "STD198052|453323",
-     "detail": "IVIRA PHARMACY, DE"
+     "key": "CHC55716-00|453329",
+     "detail": "HARROLD'S PHARMACY, PA"
     },
     {
-     "key": "STD198053|453326",
-     "detail": "GREENHILL SPECIALTY PHARMACY LLC., DE"
+     "key": "CHC55716-00|453377",
+     "detail": "THE PRESCRIPTION CENTER, PA"
+    },
+    {
+     "key": "CHC55716-00|453376",
+     "detail": "THE PRESCRIPTION CENTER-CHERRY STREET, PA"
+    },
+    {
+     "key": "CHC55716-01|453332",
+     "detail": "HARROLD'S PHARMACY, PA"
+    },
+    {
+     "key": "CHC55716-02|453335",
+     "detail": "HARROLD'S PHARMACY, PA"
+    },
+    {
+     "key": "CHC55716-03|453338",
+     "detail": "HARROLD'S PHARMACY, PA"
     }
    ]
   },
@@ -90,36 +124,73 @@
    "title": "340B covered entities changed",
    "items": [
     {
-     "key": "CAH171327-00",
-     "detail": "ELLSWORTH COUNTY MEDICAL CENTER"
+     "key": "CAH181331-08",
+     "detail": "APPALACHIAN REGIONAL HEALTHCARE INC. D/B/A MCDOWELL ARH HOSPITAL"
     },
     {
-     "key": "CHC08772-05",
-     "detail": "GRACEMED HEALTH CLINIC, INC."
+     "key": "CAH451348-00",
+     "detail": "MCCULLOCH COUNTY HOSPITAL DISTRICT D/B/A HEART OF TEXAS HEALTHCARE SYSTEM"
     },
     {
-     "key": "DSH050740",
-     "detail": "CEDARS-SINAI MARINA DEL REY HOSPITAL"
+     "key": "CAH511310-09",
+     "detail": "APPALACHIAN REGIONAL HEALTHCARE INC. D/B/A SUMMERS CO ARH HOSPITAL"
     },
     {
-     "key": "DSH050740A",
-     "detail": "CEDARS-SINAI MARINA DEL REY HOSPITAL"
+     "key": "CH04126A",
+     "detail": "Chattanooga-Hamilton County Hospital Authority d/b/a Dodson Avenue Community Health Center"
     },
     {
-     "key": "RRC230019-00",
-     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
+     "key": "CH05302AA",
+     "detail": "WEST SIDE COMMUNITY HEALTH SERVICES, INC."
     },
     {
-     "key": "RRC230019-01",
-     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
+     "key": "CH05302AD",
+     "detail": "West Side Community Health Services, Inc."
     },
     {
-     "key": "RRC230019-02",
-     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
+     "key": "CH05302T",
+     "detail": "WEST SIDE COMMUNITY HEALTH SERVICES, INC."
     },
     {
-     "key": "RRC230019-03",
-     "detail": "ASCENSION PROVIDENCE HOSPITAL DBA HENRY FORD HEALTH PROVIDENCE SOUTHFIELD HOSPITAL"
+     "key": "CHC55716-00",
+     "detail": "THE WRIGHT CENTER MEDICAL GROUP"
+    }
+   ]
+  },
+  {
+   "title": "Orange Book patents added",
+   "items": [
+    {
+     "key": "N|213702|001|12778951|U-4657",
+     "detail": "2040-05-29"
+    },
+    {
+     "key": "N|213702|001|12773405|U-4658",
+     "detail": "2041-09-03"
+    },
+    {
+     "key": "N|215431|001|12778961|U-1719",
+     "detail": "2040-04-24"
+    },
+    {
+     "key": "N|215430|001|12797383|U-4515",
+     "detail": "2043-01-20"
+    },
+    {
+     "key": "N|215430|002|12797383|U-4515",
+     "detail": "2043-01-20"
+    },
+    {
+     "key": "N|215430|001|12778946|U-4516",
+     "detail": "2043-01-20"
+    },
+    {
+     "key": "N|215430|002|12778946|U-4516",
+     "detail": "2043-01-20"
+    },
+    {
+     "key": "N|215430|001|12778911|U-4516",
+     "detail": "2043-01-23"
     }
    ]
   }
