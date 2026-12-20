@@ -1,48 +1,30 @@
 {
- "snapshot_date": "2026-12-14",
- "prev_snapshot_date": "2026-12-09",
+ "snapshot_date": "2026-12-20",
+ "prev_snapshot_date": "2026-12-14",
  "by_table": [
   {
    "table": "ndc_package",
-   "added": 1119,
-   "removed": 531,
-   "changed": 444
+   "added": 699,
+   "removed": 344,
+   "changed": 173
   },
   {
    "table": "ndc_product",
-   "added": 2502,
-   "removed": 2241,
-   "changed": 4
-  },
-  {
-   "table": "ob_exclusivity",
-   "added": 20,
-   "removed": 2,
-   "changed": 0
-  },
-  {
-   "table": "ob_patent",
-   "added": 259,
-   "removed": 25,
-   "changed": 7
-  },
-  {
-   "table": "ob_product",
-   "added": 177,
-   "removed": 1,
-   "changed": 608
+   "added": 2101,
+   "removed": 1895,
+   "changed": 9
   },
   {
    "table": "opais_contract_pharmacy",
    "added": 21,
    "removed": 0,
-   "changed": 386
+   "changed": 328
   },
   {
    "table": "opais_covered_entity",
    "added": 4,
    "removed": 0,
-   "changed": 44
+   "changed": 206
   }
  ],
  "highlights": [
@@ -50,36 +32,36 @@
    "title": "New NDC packages listed",
    "items": [
     {
-     "key": "38779007501",
-     "detail": "2500 g in 1 JAR (38779-0075-1) "
+     "key": "11387002106",
+     "detail": "10 kg in 1 CARTON (11387-021-06) "
     },
     {
-     "key": "38779015004",
-     "detail": "25 g in 1 JAR (38779-0150-4) "
+     "key": "11822001901",
+     "detail": "1 BOTTLE in 1 CARTON (11822-0019-1)  / 14 CAPSULE, DELAYED RELEASE in 1 BOTTLE"
     },
     {
-     "key": "42291002610",
-     "detail": "1000 TABLET in 1 BOTTLE (42291-026-10) "
+     "key": "67296191802",
+     "detail": "20 BLISTER PACK in 1 CARTON (67296-1918-2)  / 1 GUM, CHEWING in 1 BLISTER PACK"
     },
     {
-     "key": "42291002790",
-     "detail": "90 TABLET in 1 BOTTLE (42291-027-90) "
+     "key": "68391013300",
+     "detail": "6 BOTTLE, SPRAY in 1 PACKAGE (68391-133-00)  / 144 SPRAY, METERED in 1 BOTTLE, SPRAY (68391-133-09) "
     },
     {
-     "key": "42385093611",
-     "detail": "1000 TABLET, FILM COATED in 1 BOTTLE (42385-936-11) "
+     "key": "68788422601",
+     "detail": "100 TABLET, FILM COATED in 1 BOTTLE (68788-4226-1) "
     },
     {
-     "key": "43473012904",
-     "detail": "118 mL in 1 BOTTLE, PLASTIC (43473-129-04) "
+     "key": "33342061977",
+     "detail": "1 kg in 1 CONTAINER (33342-619-77) "
     },
     {
-     "key": "48201010601",
-     "detail": "1 BOTTLE, DROPPER in 1 BOX (48201-106-01)  / 15 mL in 1 BOTTLE, DROPPER"
+     "key": "48951141601",
+     "detail": "10 AMPULE in 1 BOX (48951-1416-1)  / 1 mL in 1 AMPULE"
     },
     {
-     "key": "51316065901",
-     "detail": "1 BOTTLE, DROPPER in 1 BOX (51316-659-01)  / 15 mL in 1 BOTTLE, DROPPER"
+     "key": "69367025709",
+     "detail": "90 TABLET, FILM COATED in 1 BOTTLE (69367-257-09) "
     }
    ]
   },
@@ -87,36 +69,36 @@
    "title": "340B contract pharmacy arrangements added",
    "items": [
     {
-     "key": "STD489101|443691",
-     "detail": "CURANT HEALTH FLORIDA, LLC, FL"
+     "key": "STD900162|448698",
+     "detail": "WALGREEN CO, CA"
     },
     {
-     "key": "STD489101|443692",
-     "detail": "CURANT HEALTH GEORGIA LLC, GA"
+     "key": "STD900162|448690",
+     "detail": "WALGREEN CO., CA"
     },
     {
-     "key": "CHC55716-00|453329",
-     "detail": "HARROLD'S PHARMACY, PA"
+     "key": "STD900162|448704",
+     "detail": "WALGREEN CO., CA"
     },
     {
-     "key": "CHC55716-00|453377",
-     "detail": "THE PRESCRIPTION CENTER, PA"
+     "key": "STD900162|448696",
+     "detail": "WALGREEN CO., CA"
     },
     {
-     "key": "CHC55716-00|453376",
-     "detail": "THE PRESCRIPTION CENTER-CHERRY STREET, PA"
+     "key": "STD900162|448692",
+     "detail": "WALGREEN CO., CA"
     },
     {
-     "key": "CHC55716-01|453332",
-     "detail": "HARROLD'S PHARMACY, PA"
+     "key": "STD900162|448694",
+     "detail": "WALGREEN CO., CA"
     },
     {
-     "key": "CHC55716-02|453335",
-     "detail": "HARROLD'S PHARMACY, PA"
+     "key": "STD900261|448685",
+     "detail": "WALGREEN CO, CA"
     },
     {
-     "key": "CHC55716-03|453338",
-     "detail": "HARROLD'S PHARMACY, PA"
+     "key": "STD900261|448677",
+     "detail": "WALGREEN CO., CA"
     }
    ]
   },
@@ -124,73 +106,36 @@
    "title": "340B covered entities changed",
    "items": [
     {
-     "key": "CAH181331-08",
-     "detail": "APPALACHIAN REGIONAL HEALTHCARE INC. D/B/A MCDOWELL ARH HOSPITAL"
+     "key": "DSH230017BA",
+     "detail": "BRONSON METHODIST HOSPITAL"
     },
     {
-     "key": "CAH451348-00",
-     "detail": "MCCULLOCH COUNTY HOSPITAL DISTRICT D/B/A HEART OF TEXAS HEALTHCARE SYSTEM"
+     "key": "DSH230017BR",
+     "detail": "BRONSON METHODIST HOSPITAL"
     },
     {
-     "key": "CAH511310-09",
-     "detail": "APPALACHIAN REGIONAL HEALTHCARE INC. D/B/A SUMMERS CO ARH HOSPITAL"
+     "key": "DSH230035",
+     "detail": "Spectrum Health United DBA Corewell Health Greenville Hospital"
     },
     {
-     "key": "CH04126A",
-     "detail": "Chattanooga-Hamilton County Hospital Authority d/b/a Dodson Avenue Community Health Center"
+     "key": "DSH230035A",
+     "detail": "Spectrum Health United DBA Corewell Health Greenville Hospital"
     },
     {
-     "key": "CH05302AA",
-     "detail": "WEST SIDE COMMUNITY HEALTH SERVICES, INC."
+     "key": "DSH230035C",
+     "detail": "Spectrum Health United DBA Corewell Health Greenville Hospital"
     },
     {
-     "key": "CH05302AD",
-     "detail": "West Side Community Health Services, Inc."
+     "key": "DSH230035D",
+     "detail": "Spectrum Health United DBA Corewell Health Greenville Hospital"
     },
     {
-     "key": "CH05302T",
-     "detail": "WEST SIDE COMMUNITY HEALTH SERVICES, INC."
+     "key": "DSH230035G",
+     "detail": "Spectrum Health United DBA Corewell Health Greenville Hospital"
     },
     {
-     "key": "CHC55716-00",
-     "detail": "THE WRIGHT CENTER MEDICAL GROUP"
-    }
-   ]
-  },
-  {
-   "title": "Orange Book patents added",
-   "items": [
-    {
-     "key": "N|213702|001|12778951|U-4657",
-     "detail": "2040-05-29"
-    },
-    {
-     "key": "N|213702|001|12773405|U-4658",
-     "detail": "2041-09-03"
-    },
-    {
-     "key": "N|215431|001|12778961|U-1719",
-     "detail": "2040-04-24"
-    },
-    {
-     "key": "N|215430|001|12797383|U-4515",
-     "detail": "2043-01-20"
-    },
-    {
-     "key": "N|215430|002|12797383|U-4515",
-     "detail": "2043-01-20"
-    },
-    {
-     "key": "N|215430|001|12778946|U-4516",
-     "detail": "2043-01-20"
-    },
-    {
-     "key": "N|215430|002|12778946|U-4516",
-     "detail": "2043-01-20"
-    },
-    {
-     "key": "N|215430|001|12778911|U-4516",
-     "detail": "2043-01-23"
+     "key": "DSH230035H",
+     "detail": "Spectrum Health United DBA Corewell Health Greenville Hospital"
     }
    ]
   }
